@@ -408,8 +408,8 @@ Most plugins work out-of-the-box and don't require additional configuration. How
 ### Magento Versions
 
 All plugins are compatible with:
-- Magento Open Source 2.4.4 - 2.4.8
-- Adobe Commerce 2.4.4 - 2.4.8
+- Magento Open Source 2.4.6 - 2.4.9
+- Adobe Commerce 2.4.6 - 2.4.9
 
 ### PHP Versions
 
@@ -418,6 +418,7 @@ Supported PHP versions:
 - PHP 8.2
 - PHP 8.3
 - PHP 8.4
+- PHP 8.5
 
 ### Third-Party Extensions
 

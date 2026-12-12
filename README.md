@@ -16,13 +16,13 @@
 ## Requirements
 
 ### Magento
-- **Magento 2.4.4** or later (2.4.9 recommended)
+- **Magento 2.4.6** or later (2.4.9 recommended)
 - Magento Open Source or Adobe Commerce
 
 ### PHP
 | Version | Status |
 |---------|--------|
-| PHP 8.1 | ✅ Minimum required |
+| PHP 8.1 | ✅ Minimum required (Magento 2.4.6 only) |
 | PHP 8.2 | ✅ Supported |
 | PHP 8.3 | ✅ Fully supported |
 | PHP 8.4 | ✅ Fully supported |

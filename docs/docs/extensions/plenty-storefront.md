@@ -107,8 +107,8 @@ Status: Low Stock - Order soon
 - `byte8/module-plenty-stock` - Required for inventory data
 
 ### System Requirements
-- Magento 2.4.4 - 2.4.8
-- PHP 8.1 - 8.4
+- Magento 2.4.6 - 2.4.9
+- PHP 8.1 - 8.5
 - Mage2Plenty connector installed and configured
 
 ## Installation

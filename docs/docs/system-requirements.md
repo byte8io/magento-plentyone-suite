@@ -33,15 +33,16 @@ If you require further help, contact us at **support@byte8.io** or give us a cal
 
 ## Magento 2.x Release
 
-Our extension is compatible with **Magento 2.4.4** and later versions.
+Our extension is compatible with **Magento 2.4.6** and later versions.
 
 ### Supported Magento Versions
 
-- Magento 2.4.4
-- Magento 2.4.5
 - Magento 2.4.6
 - Magento 2.4.7
-- Magento 2.4.8 (latest)
+- Magento 2.4.8
+- Magento 2.4.9 (latest)
+
+Magento 2.4.5 and earlier are not supported. See [Magento Version Compatibility](/docs/magento-version-compatibility) for the PHP versions each Magento release runs on.
 
 :::tip
 To download the latest Magento, please visit [Magento Download Releases](https://magento.com/tech-resources/download) page.
@@ -51,16 +52,17 @@ To view Magento system requirements, visit [System requirements](https://experie
 
 ## PHP Requirements
 
-Mage2Plenty requires **PHP 8.1** or higher.
+Mage2Plenty requires **PHP 8.1** or higher. Use a PHP version your Magento release supports: PHP 8.1 is only available on Magento 2.4.6; Magento 2.4.7 needs PHP 8.2 or 8.3.
 
 ### Supported PHP Versions
 
 | Version | Status |
 |---------|--------|
-| PHP 8.1 | ✅ Minimum required |
-| PHP 8.2 | ✅ Recommended |
+| PHP 8.1 | ✅ Minimum required (Magento 2.4.6 only) |
+| PHP 8.2 | ✅ Supported |
 | PHP 8.3 | ✅ Fully supported |
 | PHP 8.4 | ✅ Fully supported |
+| PHP 8.5 | ✅ Fully supported |
 
 ### Required PHP Extensions
 
@@ -166,7 +168,7 @@ You can find the latest libcurl package here: [curl.haxx.se](https://curl.haxx.s
 ### Elasticsearch / OpenSearch
 
 - Elasticsearch 7.17 or OpenSearch 1.2+ for catalog search
-- Required for Magento 2.4.4+
+- Required by Magento
 
 ### Message Queue (Highly Recommended)
 
@@ -188,12 +190,12 @@ This command will verify all requirements are met for Mage2Plenty operation and 
 Use this checklist to verify your environment is ready:
 
 - [ ] PlentyONE account created and configured
-- [ ] Magento 2.4.4+ installed and running
+- [ ] Magento 2.4.6+ installed and running
 - [ ] PHP 8.1+ with all required extensions
 - [ ] MySQL 8.0+ or MariaDB 10.6+
 - [ ] Composer 2.2+ installed
 - [ ] SSL certificate configured
 - [ ] Adequate memory limits set
 - [ ] Redis configured (recommended)
-- [ ] Elasticsearch/OpenSearch installed (required for Magento 2.4.4+)
+- [ ] Elasticsearch/OpenSearch installed (required by Magento)
 - [ ] RabbitMQ configured (recommended)

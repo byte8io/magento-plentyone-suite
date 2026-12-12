@@ -58,7 +58,7 @@ Before you begin, make sure you have:
 1. **Mage2Plenty License** - [Purchase the extension](https://mage2plenty.com/magento2-plentymarkets-connector/) for your Magento edition
 2. **[System Requirements](/docs/system-requirements)** - Check if your environment meets all requirements
 3. **PlentyONE Account** - Active PlentyONE account with API access
-4. **Magento 2.4.4+** - Compatible Magento installation
+4. **Magento 2.4.6+** - Compatible Magento installation
 5. **Composer** - For installing the extension
 
 ## Quick Start
@@ -69,7 +69,7 @@ Follow these steps to get Mage2Plenty up and running. **Complete all 7 steps** f
 
 First, verify your system meets all [requirements](/docs/system-requirements):
 
-- Magento 2.4.4 or higher
+- Magento 2.4.6 or higher
 - PHP 8.1 or higher
 - MySQL 8.0 or MariaDB 10.6
 - Required PHP extensions (including curl, json, openssl, xml, zip, mbstring)

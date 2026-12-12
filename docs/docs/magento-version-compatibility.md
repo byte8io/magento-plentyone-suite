@@ -18,8 +18,10 @@ Mage2Plenty is available in two editions tailored to your Magento installation:
 
 | Edition | Package Name | Magento Version | PHP Versions |
 |---------|-------------|-----------------|--------------|
-| **Open Source** | `byte8/magento-plentyone-suite` | ≥ 2.4.4 | 8.1, 8.2, 8.3, 8.4 |
-| **Adobe Commerce** | `byte8/magento-plentyone-suite-ac` | ≥ 2.4.4 | 8.1, 8.2, 8.3, 8.4 |
+| **Open Source** | `byte8/magento-plentyone-suite` | 2.4.6 – 2.4.9 | 8.1, 8.2, 8.3, 8.4, 8.5 |
+| **Adobe Commerce** | `byte8/magento-plentyone-suite-ac` | 2.4.6 – 2.4.9 | 8.1, 8.2, 8.3, 8.4, 8.5 |
+
+The PHP versions you can actually use depend on your Magento release; see the [compatibility matrix](#compatibility-matrix).
 
 ## Installation Commands
 
@@ -43,103 +45,23 @@ composer require byte8/magento-plentyone-suite-ac
 
 ### Minimum Requirements
 
-- **Magento**: 2.4.4 or higher (Open Source or Adobe Commerce)
-- **PHP**: 8.1 or higher
+- **Magento**: 2.4.6 or higher (Open Source or Adobe Commerce)
+- **PHP**: 8.1 or higher (PHP 8.1 is only available on Magento 2.4.6)
 - **Composer**: 2.2 or higher
 
 ### Recommended Setup
 
-- **Magento**: 2.4.7 or 2.4.8 (latest)
-- **PHP**: 8.2 or 8.3
+- **Magento**: 2.4.9 (latest)
+- **PHP**: 8.4
 - **Database**: MySQL 8.0 or MariaDB 10.6
-- **Search**: Elasticsearch 7.17+ or OpenSearch 1.2+
+- **Search**: OpenSearch or Elasticsearch, in a version your Magento release supports
 - **Cache**: Redis 6.2+
 - **Queue**: RabbitMQ 3.9+
 
 ## Supported Magento Versions
 
-### Magento 2.4.4
+One package supports every Magento release listed here; no version constraint per Magento release is needed.
 
-**Status**: ✅ Supported
-
-- PHP 8.1, 8.2
-- First version requiring PHP 8.1+
-- Introduced Elasticsearch requirement
-- Full MSI (Multi-Source Inventory) support
-
-**Installation**:
-```bash
-# Open Source
-composer require byte8/magento-plentyone-suite ^1.13.0
-
-# Adobe Commerce
-composer require byte8/magento-plentyone-suite-ac ^1.13.0
-```
-
-### Magento 2.4.5
-
-**Status**: ✅ Supported
-
-- PHP 8.1, 8.2
-- Improved performance
-- Enhanced security features
-- Better error handling
-
-**Installation**:
-```bash
-# Open Source
-composer require byte8/magento-plentyone-suite ^1.14.0
-
-# Adobe Commerce
-composer require byte8/magento-plentyone-suite-ac ^1.14.0
-```
-
-### Magento 2.4.6
-
-**Status**: ✅ Supported
-
-- PHP 8.1, 8.2, 8.3
-- Added PHP 8.3 support
-- Updated dependencies
-- Performance optimizations
-
-**Installation**:
-```bash
-# Open Source
-composer require byte8/magento-plentyone-suite ^1.14.0
-
-# Adobe Commerce
-composer require byte8/magento-plentyone-suite-ac ^1.14.0
-```
-
-### Magento 2.4.7
-
-**Status**: ✅ Supported & Recommended
-
-- PHP 8.1, 8.2, 8.3
-- Latest stable release line
-- Recommended for new installations
-- Enhanced stability and performance
-
-**Installation**:
-```bash
-# Open Source
-composer require byte8/magento-plentyone-suite ^1.15.0
-
-# Adobe Commerce
-composer require byte8/magento-plentyone-suite-ac ^1.15.0
-```
-
-### Magento 2.4.8+
-
-**Status**: ✅ Supported & Latest
-
-- PHP 8.1, 8.2, 8.3, 8.4
-- Cutting edge features
-- Continuous bi-weekly updates
-- Best performance and security
-
-**Installation**:
 ```bash
 # Open Source
 composer require byte8/magento-plentyone-suite
@@ -148,67 +70,74 @@ composer require byte8/magento-plentyone-suite
 composer require byte8/magento-plentyone-suite-ac
 ```
 
+### Magento 2.4.6
+
+**Status**: ✅ Supported (minimum)
+
+- PHP 8.1, 8.2
+- The oldest Magento release the connector supports
+
+### Magento 2.4.7
+
+**Status**: ✅ Supported
+
+- PHP 8.2, 8.3
+- PHP 8.1 is not supported by Magento 2.4.7
+
+### Magento 2.4.8
+
+**Status**: ✅ Supported
+
+- PHP 8.3, 8.4
+
+### Magento 2.4.9
+
+**Status**: ✅ Supported & Recommended
+
+- PHP 8.3, 8.4, 8.5
+- Latest Magento release, recommended for new installations
+
 ## PHP Version Support
 
-### PHP 8.1
-- ✅ Minimum Required Version
-- Fully supported
-- Required for all Mage2Plenty versions
-- Full feature compatibility
+| PHP | Connector | Available on Magento |
+|-----|-----------|----------------------|
+| 8.1 | ✅ Minimum required | 2.4.6 |
+| 8.2 | ✅ Supported | 2.4.6, 2.4.7 |
+| 8.3 | ✅ Fully supported | 2.4.7, 2.4.8, 2.4.9 |
+| 8.4 | ✅ Fully supported | 2.4.8, 2.4.9 |
+| 8.5 | ✅ Fully supported | 2.4.9 |
 
-### PHP 8.2
-- ✅ Fully Supported & Recommended
-- Better performance than PHP 8.1
-- Improved type system
-- Better error messages
-- Ideal for production
+## Legacy Versions (Not Supported)
 
-### PHP 8.3
-- ✅ Fully Supported
-- Best performance
-- Most secure option
-- Latest language features
-- Supported in Mage2Plenty 1.14.0+
-
-### PHP 8.4
-- ✅ Supported (Beta)
-- Cutting edge features
-- For testing and development
-- Production-ready with Magento 2.4.8+
-
-## Legacy Versions (Not Maintained)
-
-:::warning End of Life
-The following versions are no longer supported and do not receive updates or security patches.
+:::warning Not supported
+The current connector does not support the following Magento versions.
 :::
 
-### Magento 2.3.x
+### Magento 2.4.4 and 2.4.5
 
-- **Status**: ❌ End of Life
-- Last supported in Mage2Plenty 1.0.x
-- PHP 7.2-7.4 compatibility
-- No security patches
-- **Action Required**: Upgrade to Magento 2.4.4+
+- **Status**: ❌ Not supported
+- **Action Required**: Upgrade to Magento 2.4.6 or higher
 
 ### Magento 2.4.0 - 2.4.3
 
 - **Status**: ❌ End of Life
-- Last supported in Mage2Plenty 1.1.x
-- PHP 7.4-8.1 compatibility
-- End of life as of 2024
-- **Action Required**: Upgrade to Magento 2.4.4+
+- **Action Required**: Upgrade to Magento 2.4.6 or higher
+
+### Magento 2.3.x
+
+- **Status**: ❌ End of Life
+- **Action Required**: Upgrade to Magento 2.4.6 or higher
 
 ## Compatibility Matrix
 
-| Magento Version | Mage2Plenty Version | PHP Versions | Status |
-|-----------------|---------------------|--------------|--------|
-| 2.3.x | 1.0.x | 7.2, 7.3, 7.4 | ❌ EOL |
-| 2.4.0 - 2.4.3 | 1.1.x | 7.4, 8.0, 8.1 | ❌ EOL |
-| 2.4.4 | 1.13.x | 8.1, 8.2 | ✅ Supported |
-| 2.4.5 | 1.14.x | 8.1, 8.2 | ✅ Supported |
-| 2.4.6 | 1.14.x | 8.1, 8.2, 8.3 | ✅ Supported |
-| 2.4.7 | 1.15.x | 8.1, 8.2, 8.3 | ✅ Recommended |
-| 2.4.8+ | Latest | 8.1, 8.2, 8.3, 8.4 | ✅ Latest |
+| Magento Version | PHP Versions | Status |
+|-----------------|--------------|--------|
+| 2.3.x | — | ❌ Not supported |
+| 2.4.0 - 2.4.5 | — | ❌ Not supported |
+| 2.4.6 | 8.1, 8.2 | ✅ Supported (minimum) |
+| 2.4.7 | 8.2, 8.3 | ✅ Supported |
+| 2.4.8 | 8.3, 8.4 | ✅ Supported |
+| 2.4.9 | 8.3, 8.4, 8.5 | ✅ Recommended |
 
 ## Feature Availability by Version
 
@@ -228,34 +157,22 @@ The following versions are no longer supported and do not receive updates or sec
 
 ## Upgrade Paths
 
-### From Magento 2.3.x
+### From Magento 2.4.5 or earlier
 
-1. ⬆️ Upgrade to PHP 8.1+
-2. ⬆️ Upgrade to Magento 2.4.4+
-3. 🔍 Install Elasticsearch/OpenSearch
-4. 📦 Update to Mage2Plenty 1.13.x or higher
+1. ⬆️ Upgrade PHP to a version your target Magento release supports (see the [compatibility matrix](#compatibility-matrix))
+2. ⬆️ Upgrade to Magento 2.4.6 or higher
+3. 📦 Install or update the connector
 
 ```bash
-# After Magento upgrade, install appropriate package
-composer require byte8/magento-plentyone-suite  # or mage2plenty-ac
+composer require byte8/magento-plentyone-suite  # or magento-plentyone-suite-ac
 ```
 
-### From Magento 2.4.0-2.4.3
+### Within Magento 2.4.6+
 
-1. ✔️ Ensure PHP 8.1+ is installed
-2. ⬆️ Upgrade to Magento 2.4.4+
-3. 📦 Update to Mage2Plenty 1.13.x or higher
+Update the connector to the latest release:
 
 ```bash
-composer require byte8/magento-plentyone-suite  # or mage2plenty-ac
-```
-
-### Within Magento 2.4.4+
-
-Simply update Mage2Plenty to the version matching your Magento installation:
-
-```bash
-composer update byte8/magento-plentyone-suite  # or mage2plenty-ac
+composer update byte8/magento-plentyone-suite --with-dependencies  # or magento-plentyone-suite-ac
 bin/magento setup:upgrade
 bin/magento setup:di:compile
 bin/magento cache:flush
@@ -332,7 +249,7 @@ If you need assistance with version compatibility:
 ## Important Notes
 
 :::warning Security Notice
-Magento versions prior to 2.4.4 are no longer supported. Running older versions poses **significant security risks**. Please upgrade immediately.
+Magento versions prior to 2.4.6 are not supported. Running older versions poses **significant security risks**. Please upgrade immediately.
 :::
 
 :::tip Best Practice
@@ -341,7 +258,7 @@ Always test upgrades in a staging environment before applying to production. Thi
 
 :::info Performance Tip
 For best performance and security, always use:
-- Latest version of Magento (currently 2.4.8)
-- Latest PHP version compatible with your Magento (PHP 8.3 recommended)
+- Latest version of Magento (currently 2.4.9)
+- Latest PHP version compatible with your Magento
 - Latest Mage2Plenty version for your Magento edition
 :::

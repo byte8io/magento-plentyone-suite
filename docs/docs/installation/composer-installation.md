@@ -117,28 +117,16 @@ composer require byte8/magento-plentyone-suite-ac
 The above commands will install the extension compatible with the latest Magento release.
 :::
 
-#### Install Specific Version
+#### Supported Magento Versions
 
-To install an extension compatible with a specific Magento version, append the appropriate version constraint:
-
-```bash
-# For Magento 2.4.7
-composer require byte8/magento-plentyone-suite ~1.15.0
-
-# For Magento 2.4.6
-composer require byte8/magento-plentyone-suite ~1.14.0
-
-# For Magento 2.4.4
-composer require byte8/magento-plentyone-suite ~1.13.0
-```
+The current release supports Magento 2.4.6 to 2.4.9 with one package, so no version constraint per Magento release is needed. Magento 2.4.5 and earlier are not supported.
 
 :::warning System Requirements
-Magento 2.4.4+ requires PHP 8.1 or higher. Ensure your environment meets all [system requirements](/docs/system-requirements) before installation.
+The connector requires PHP 8.1 or higher, and your Magento release decides which PHP versions you can run: PHP 8.1 is only available on Magento 2.4.6. Ensure your environment meets all [system requirements](/docs/system-requirements) before installation.
 :::
 
 :::tip Version Information
-- Latest stable version: **1.15.1**
-- Compatible with: **Magento 2.4.7+**
+- Compatible with: **Magento 2.4.6 – 2.4.9**
 - Refer to [Magento Version Compatibility](/docs/magento-version-compatibility) for a complete list of compatible versions
 :::
 
