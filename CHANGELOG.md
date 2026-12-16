@@ -7,6 +7,29 @@
 
 
 
+
+# magento-plentyone-suite [4.7.0] 16 Dec 2026
+
+### byte8/module-core [3.6.0]
+- **Feature**: mask credentials and personal data in connector logs
+- **Fix**: mask personal data inside serialised request and response bodies in logs
+- **Fix**: seed patch_list with Byte8 patch names before legacy-aliased patches run
+
+### byte8/module-plenty-attribute [3.0.3]
+- **Fix**: declare SoftCommerce alias on DeleteManufacturerDataAfterCasingFix
+
+### byte8/module-plenty-order [3.4.0]
+- **Feature**: detect orders shipped in PlentyONE that have no Magento shipment
+- **Feature**: add per-payment-method payment-received invoice rules to order import
+- **Fix**: turn the collected-payment cancellation guard off by default
+- **Fix**: do not block cancellation for payments that were only authorised
+- **Fix**: add missing retry settings to the order import profile form
+- **Fix**: book order export payments by method of payment instead of last row
+
+### byte8/module-profile [4.1.1]
+- **Fix**: schedule the profile history cleanup cron again
+
+
 # magento-plentyone-suite [4.6.0] 16 Nov 2026
 
 ### byte8/module-core [3.5.0]
