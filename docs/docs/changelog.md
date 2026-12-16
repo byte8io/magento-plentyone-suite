@@ -9,7 +9,7 @@ description: Release history for Mage2Plenty connector
 All notable changes to the Mage2Plenty connector. This project follows [Semantic Versioning](https://semver.org/).
 
 :::tip Latest Release
-**v4.6.0** - 2026-11-16 | [object Object]
+**v4.7.0** - 2026-12-16 | mask credentials and personal data in connector logs
 :::
 
 
@@ -113,6 +113,71 @@ All notable changes to the Mage2Plenty connector. This project follows [Semantic
 
 
 
+
+
+
+
+
+## module-profile v4.1.1
+
+**Released:** 2026-12-16
+
+### 🐛 Bug Fixes
+
+- schedule the profile history cleanup cron again
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v4.1.1)
+
+---
+
+## module-plenty-order v3.4.0
+
+**Released:** 2026-12-16
+
+### ✨ New Features
+
+- detect orders shipped in PlentyONE that have no Magento shipment
+- add per-payment-method payment-received invoice rules to order import
+
+### 🐛 Bug Fixes
+
+- turn the collected-payment cancellation guard off by default
+- do not block cancellation for payments that were only authorised
+- add missing retry settings to the order import profile form
+- book order export payments by method of payment instead of last row
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v3.4.0)
+
+---
+
+## module-plenty-attribute v3.0.3
+
+**Released:** 2026-12-16
+
+### 🐛 Bug Fixes
+
+- declare SoftCommerce alias on DeleteManufacturerDataAfterCasingFix
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v3.0.3)
+
+---
+
+## module-core v3.6.0
+
+**Released:** 2026-12-16
+
+### ✨ New Features
+
+- mask credentials and personal data in connector logs
+
+### 🐛 Bug Fixes
+
+- mask personal data inside serialised request and response bodies in logs
+- seed patch_list with Byte8 patch names before legacy-aliased patches run
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v3.6.0)
+
+---
 
 ## module-profile-notification v3.0.1
 
