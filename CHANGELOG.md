@@ -8,6 +8,16 @@
 
 
 
+
+# magento-plentyone-suite [4.8.0] 22 Dec 2026
+
+### byte8/module-plenty-order [3.4.1]
+- **Fix**: remove order items that PlentyONE no longer returns on re-collect
+
+### byte8/module-profile-notification [3.1.0]
+- **Feature**: limit how often the same error is emailed in batch summaries
+
+
 # magento-plentyone-suite [4.7.0] 16 Dec 2026
 
 ### byte8/module-core [3.6.0]
