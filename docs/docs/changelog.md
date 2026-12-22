@@ -9,7 +9,7 @@ description: Release history for Mage2Plenty connector
 All notable changes to the Mage2Plenty connector. This project follows [Semantic Versioning](https://semver.org/).
 
 :::tip Latest Release
-**v4.7.0** - 2026-12-16 | mask credentials and personal data in connector logs
+**v4.8.0** - 2026-12-22 | limit how often the same error is emailed in batch summaries
 :::
 
 
@@ -117,6 +117,32 @@ All notable changes to the Mage2Plenty connector. This project follows [Semantic
 
 
 
+
+
+
+## module-profile-notification v3.1.0
+
+**Released:** 2026-12-22
+
+### ✨ New Features
+
+- limit how often the same error is emailed in batch summaries
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v3.1.0)
+
+---
+
+## module-plenty-order v3.4.1
+
+**Released:** 2026-12-22
+
+### 🐛 Bug Fixes
+
+- remove order items that PlentyONE no longer returns on re-collect
+
+[View Release on GitHub](https://github.com/byte8io/magento-plentyone-suite/releases/tag/v3.4.1)
+
+---
 
 ## module-profile v4.1.1
 
